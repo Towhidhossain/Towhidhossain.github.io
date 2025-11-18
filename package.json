@@ -1,0 +1,24 @@
+{
+  "name": "towhidhossain.github.io",
+  "version": "1.0.0",
+  "description": "Towhid Hossain — Simple Portfolio",
+  "main": "index.js",
+  "scripts": {
+    "dev": "http-server -c-1 -p 3000",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Towhidhossain/Towhidhossain.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Towhidhossain/Towhidhossain.github.io/issues"
+  },
+  "homepage": "https://github.com/Towhidhossain/Towhidhossain.github.io#readme",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
